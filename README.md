@@ -1,5 +1,9 @@
 # Reusable text fine-tuning toolkit
 
+[![Toolkit checks](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/actions/workflows/toolkit-checks.yml/badge.svg)](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/actions/workflows/toolkit-checks.yml)
+
+
+
 Prepare, fine-tune, evaluate, and run inference for text tasks with Hugging Face causal language models. Each task JSON file defines the dataset, prompt, starting model, training settings, and evaluation. The included tasks default to `HuggingFaceTB/SmolLM2-135M`; experiments also use SmolLM2-360M. The original horoscope scripts remain available as learning examples.
 
 ## Project layout
