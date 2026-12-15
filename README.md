@@ -1,5 +1,5 @@
 # Reusable text fine-tuning toolkit
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Hugging_Face_Fine_Tuning?style=flat-square)](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/languages)
+**Languages:** [![Python 100.0%](https://img.shields.io/badge/Python-100.0%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/languages)
 
 [![Toolkit checks](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/actions/workflows/toolkit-checks.yml/badge.svg)](https://github.com/karitselmuthu/Hugging_Face_Fine_Tuning/actions/workflows/toolkit-checks.yml)
 
